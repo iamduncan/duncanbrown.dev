@@ -152,7 +152,7 @@ const isLoggedIn = !!Astro.locals.user;
 								: siteTitle
 							}
 						</a>
-						<p class="footer-tagline">{siteTagline}</p>
+						{siteTagline && <p class="footer-tagline">{siteTagline}</p>}
 					</div>
 					<div class="footer-nav">
 						<h4 class="footer-heading">Navigate</h4>

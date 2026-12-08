@@ -1,19 +1,18 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "my-emdash-site",
+	"name": "duncanbrown-dev",
 	"main": "./src/worker.ts",
 	"compatibility_date": "2026-02-24",
 	"compatibility_flags": ["nodejs_compat"],
-	"d1_databases": [
-		{
-			"binding": "DB",
-			"database_name": "my-emdash-site",
-		},
-	],
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "duncanbrown-dev",
+    "database_id": "a4ea7cc0-71e7-4070-8e1a-7accf0f799a5"
+ }],
 	"r2_buckets": [
 		{
 			"binding": "MEDIA",
-			"bucket_name": "my-emdash-media",
+			"bucket_name": "duncanbrown-dev-media",
 		},
 	],
 	// Worker Loader for plugin sandboxing
